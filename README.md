@@ -74,15 +74,12 @@ The unit tests are run with `./gradlew testDebugUnitTest`.
 
 ## The original version
 
-`legacy/` holds the original Eclipse project from 2011-2014, unchanged. It is
-kept for reference only and is not part of the build.
+The original Eclipse project from 2011-2014 is in the git history:
+`git show 3c48b12:legacy/` lists it, and `git checkout 3c48b12 -- legacy` brings
+it back.
 
 ## License
 
-[MIT](LICENSE), except for code by others:
-
-- `app/src/main/java/org/htmlcleaner` is HtmlCleaner by Vladimir Nikic et al.,
-  under the BSD-style license at the top of its source files. `legacy/` contains
-  a copy as well.
-- The Android Market billing code in `legacy/` comes partly from the Android
-  Open Source Project, under the Apache License 2.0, as noted in those files.
+[MIT](LICENSE), except for `app/src/main/java/org/htmlcleaner`, which is
+HtmlCleaner by Vladimir Nikic et al., under the BSD-style license at the top of
+its source files.
