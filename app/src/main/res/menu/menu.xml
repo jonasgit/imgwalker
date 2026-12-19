@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_settings_id"
+        android:alphabeticShortcut="@string/settings_shortcut"
+        android:title="@string/settings_label" />
+    <item
+        android:id="@+id/menu_about_id"
+        android:alphabeticShortcut="@string/about_shortcut"
+        android:title="@string/about_label" />
+</menu>

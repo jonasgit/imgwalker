@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">Enter URL (web page address) to start from:</string>
+    <string name="app_name">imgwalker</string>
+    <string name="images_label">Images</string>
+    <string name="default_url">"https://www.louvre.fr"</string>
+    
+    <string name="about_label">About</string>
+    <string name="about_shortcut">a</string>
+    <string name="about_text_body1">"imgwalker v"</string>
+    <string name="about_text_body2">" © Mozoft\n\n" 
+            "contains htmlcleaner by Vladimir Nikic et al."</string>
+
+    <string name="settings_label">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_shortcut">s</string>
+
+    <string name="default_url_title">Default URL</string>
+    <string name="autostart_title">Quickstart</string>
+    <string name="autostart_summary">Start using default URL</string>
+
+    <string name="minimum_show_time_summary">"Minimum show time (s)"</string>
+
+    <string name="start">Start</string>
+    <string name="bad_url">Bad URL, proper URL looks like &lt;https://www.example.com&gt;. Try again.</string>
+    <string name="end_of_internet">Found the end of the internet.</string>
+    <string name="bad_show_time">Enter a whole number of seconds, 1 or more.</string>
+</resources>

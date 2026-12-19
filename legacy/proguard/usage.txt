@@ -1,0 +1,295 @@
+com.android.vending.billing.IMarketBillingService$Stub:
+    private static final java.lang.String DESCRIPTOR
+    static final int TRANSACTION_sendBillingRequest
+    34:34:public android.os.IBinder asBinder()
+com.android.vending.billing.IMarketBillingService$Stub$Proxy:
+    82:82:public java.lang.String getInterfaceDescriptor()
+com.mozoft.imgwalker.BillingReceiver:
+    private static final java.lang.String TAG
+com.mozoft.imgwalker.BillingService:
+    private static final java.lang.String TAG
+    597:601:public void unbind()
+com.mozoft.imgwalker.BillingService$RequestPurchase:
+    211:212:public BillingService$RequestPurchase(com.mozoft.imgwalker.BillingService,java.lang.String)
+com.mozoft.imgwalker.Consts:
+    public static final java.lang.String MARKET_BILLING_SERVICE_ACTION
+    public static final java.lang.String ACTION_CONFIRM_NOTIFICATION
+    public static final java.lang.String ACTION_GET_PURCHASE_INFORMATION
+    public static final java.lang.String ACTION_RESTORE_TRANSACTIONS
+    public static final java.lang.String ACTION_NOTIFY
+    public static final java.lang.String ACTION_RESPONSE_CODE
+    public static final java.lang.String ACTION_PURCHASE_STATE_CHANGED
+    public static final java.lang.String NOTIFICATION_ID
+    public static final java.lang.String INAPP_SIGNED_DATA
+    public static final java.lang.String INAPP_SIGNATURE
+    public static final java.lang.String INAPP_REQUEST_ID
+    public static final java.lang.String INAPP_RESPONSE_CODE
+    public static final java.lang.String BILLING_REQUEST_METHOD
+    public static final java.lang.String BILLING_REQUEST_API_VERSION
+    public static final java.lang.String BILLING_REQUEST_PACKAGE_NAME
+    public static final java.lang.String BILLING_REQUEST_ITEM_ID
+    public static final java.lang.String BILLING_REQUEST_DEVELOPER_PAYLOAD
+    public static final java.lang.String BILLING_REQUEST_NOTIFY_IDS
+    public static final java.lang.String BILLING_REQUEST_NONCE
+    public static final java.lang.String BILLING_RESPONSE_RESPONSE_CODE
+    public static final java.lang.String BILLING_RESPONSE_PURCHASE_INTENT
+    public static final java.lang.String BILLING_RESPONSE_REQUEST_ID
+    public static final boolean DEBUG
+com.mozoft.imgwalker.Prefs:
+    private static final java.lang.String OPT_MINIMUM_SHOW_TIME
+    private static final java.lang.String OPT_MINIMUM_SHOW_TIME_DEF
+    private static final java.lang.String OPT_DEFAULT_URL
+    private static final java.lang.String OPT_AUTOSTART
+    private static final java.lang.String TAG
+com.mozoft.imgwalker.PurchaseObserver:
+    private static final java.lang.String TAG
+com.mozoft.imgwalker.R
+com.mozoft.imgwalker.R$attr
+com.mozoft.imgwalker.R$drawable
+com.mozoft.imgwalker.R$id
+com.mozoft.imgwalker.R$layout
+com.mozoft.imgwalker.R$menu
+com.mozoft.imgwalker.R$string
+com.mozoft.imgwalker.R$xml
+com.mozoft.imgwalker.ResponseHandler:
+    private static final java.lang.String TAG
+    49:50:public static synchronized void unregister(com.mozoft.imgwalker.PurchaseObserver)
+com.mozoft.imgwalker.Security:
+    private static final java.lang.String TAG
+    private static final java.lang.String KEY_FACTORY_ALGORITHM
+    private static final java.lang.String SIGNATURE_ALGORITHM
+com.mozoft.imgwalker.imagesactivity:
+    private static final boolean DEBUG_TITLE
+    public static final java.lang.String INTENT_URL
+    public static final int NET_CONN_TIMEOUT
+    public static final int NET_READ_TIMEOUT
+    private static final int MAX_VISITED_PAGES
+    private static final int MAX_VISITED_IMAGES
+    private static final java.lang.String TAG
+    public static final java.lang.String PREFS_NAME
+    private static final int DIALOG_CANNOT_CONNECT_ID
+    private static final int DIALOG_BILLING_NOT_SUPPORTED_ID
+    private static final java.lang.String DB_INITIALIZED
+    private static final java.lang.String PURCH_STATE
+    private static final int PREFS_ACTIVITY_ID
+com.mozoft.imgwalker.seedactivity:
+    private static final java.lang.String TAG
+    public static final java.lang.String PREFS_NAME
+    private static final int DIALOG_CANNOT_CONNECT_ID
+    private static final int DIALOG_BILLING_NOT_SUPPORTED_ID
+    private static final java.lang.String DB_INITIALIZED
+    private static final java.lang.String PURCH_STATE
+    private static final int PREFS_ACTIVITY_ID
+com.mozoft.imgwalker.util.Base64:
+    public static final boolean ENCODE
+    public static final boolean DECODE
+    private static final byte EQUALS_SIGN
+    private static final byte NEW_LINE
+    private static final byte WHITE_SPACE_ENC
+    private static final byte EQUALS_SIGN_ENC
+    210:234:private static byte[] encode3to4(byte[],int,int,byte[],int,byte[])
+    247:247:public static java.lang.String encode(byte[])
+    258:258:public static java.lang.String encodeWebSafe(byte[],boolean)
+    274:286:public static java.lang.String encode(byte[],int,int,byte[],boolean)
+    301:345:public static byte[] encode(byte[],int,int,byte[],int)
+    431:432:public static byte[] decodeWebSafe(java.lang.String)
+    445:445:public static byte[] decode(byte[])
+    458:458:public static byte[] decodeWebSafe(byte[])
+    489:489:public static byte[] decodeWebSafe(byte[],int,int)
+com.mozoft.imgwalker.util.Base64DecoderException:
+    private static final long serialVersionUID
+org.htmlcleaner.BaseToken:
+    public abstract void serialize(org.htmlcleaner.Serializer,java.io.Writer)
+org.htmlcleaner.BrowserCompactXmlSerializer
+org.htmlcleaner.CleanerProperties:
+    public static final java.lang.String BOOL_ATT_SELF
+    public static final java.lang.String BOOL_ATT_EMPTY
+    public static final java.lang.String BOOL_ATT_TRUE
+    75:75:public org.htmlcleaner.ITagInfoProvider getTagInfoProvider()
+    79:79:public boolean isAdvancedXmlEscape()
+    83:84:public void setAdvancedXmlEscape(boolean)
+    87:87:public boolean isTransResCharsToNCR()
+    91:92:public void setTransResCharsToNCR(boolean)
+    95:95:public boolean isUseCdataForScriptAndStyle()
+    99:100:public void setUseCdataForScriptAndStyle(boolean)
+    103:103:public boolean isTranslateSpecialEntities()
+    107:108:public void setTranslateSpecialEntities(boolean)
+    111:111:public boolean isTransSpecialEntitiesToNCR()
+    115:116:public void setTransSpecialEntitiesToNCR(boolean)
+    119:119:public boolean isRecognizeUnicodeChars()
+    123:124:public void setRecognizeUnicodeChars(boolean)
+    131:132:public void setOmitUnknownTags(boolean)
+    139:140:public void setTreatUnknownTagsAsContent(boolean)
+    147:148:public void setOmitDeprecatedTags(boolean)
+    155:156:public void setTreatDeprecatedTagsAsContent(boolean)
+    163:164:public void setOmitComments(boolean)
+    167:167:public boolean isOmitXmlDeclaration()
+    171:172:public void setOmitXmlDeclaration(boolean)
+    175:175:public boolean isOmitDoctypeDeclaration()
+    179:180:public void setOmitDoctypeDeclaration(boolean)
+    183:183:public boolean isOmitHtmlEnvelope()
+    187:188:public void setOmitHtmlEnvelope(boolean)
+    191:191:public boolean isUseEmptyElementTags()
+    195:196:public void setUseEmptyElementTags(boolean)
+    203:204:public void setAllowMultiWordAttributes(boolean)
+    211:212:public void setAllowHtmlInsideAttributes(boolean)
+    219:220:public void setIgnoreQuestAndExclam(boolean)
+    227:228:public void setNamespacesAware(boolean)
+    235:236:public void setHyphenReplacementInComment(java.lang.String)
+    239:239:public java.lang.String getPruneTags()
+    243:244:public void setPruneTags(java.lang.String)
+    247:247:public java.lang.String getBooleanAttributeValues()
+    251:258:public void setBooleanAttributeValues(java.lang.String)
+org.htmlcleaner.CleanerTransformations:
+    55:58:public void addTransformation(org.htmlcleaner.TagTransformation)
+org.htmlcleaner.CommandLine
+org.htmlcleaner.CommentNode:
+    61:61:public java.lang.StringBuilder getContent()
+    69:70:public void serialize(org.htmlcleaner.Serializer,java.io.Writer)
+org.htmlcleaner.CompactHtmlSerializer
+org.htmlcleaner.CompactXmlSerializer
+org.htmlcleaner.ConfigFileTagProvider
+org.htmlcleaner.ConfigFileTagProvider$ConfigParser
+org.htmlcleaner.ContentNode:
+    50:52:public ContentNode(java.lang.String)
+    64:64:public java.lang.StringBuilder getContent()
+    68:69:public void serialize(org.htmlcleaner.Serializer,java.io.Writer)
+org.htmlcleaner.DefaultTagProvider:
+    477:480:public void removeTagInfo(java.lang.String)
+    487:490:public void addTagInfo(org.htmlcleaner.TagInfo)
+org.htmlcleaner.DoctypeToken:
+    75:91:public boolean isValid()
+    111:111:public java.lang.String getName()
+    115:116:public void serialize(org.htmlcleaner.Serializer,java.io.Writer)
+    119:119:public java.lang.String getPart1()
+    123:123:public java.lang.String getPart2()
+    127:127:public java.lang.String getPart3()
+    131:131:public java.lang.String getPart4()
+org.htmlcleaner.DomSerializer
+org.htmlcleaner.EndTagToken:
+    61:61:public void serialize(org.htmlcleaner.Serializer,java.io.Writer)
+org.htmlcleaner.HtmlCleaner:
+    252:253:public HtmlCleaner(org.htmlcleaner.ITagInfoProvider)
+    260:261:public HtmlCleaner(org.htmlcleaner.CleanerProperties)
+    276:279:public org.htmlcleaner.TagNode clean(java.lang.String)
+    284:286:public org.htmlcleaner.TagNode clean(java.io.File,java.lang.String)
+    290:290:public org.htmlcleaner.TagNode clean(java.io.File)
+    294:304:public org.htmlcleaner.TagNode clean(java.net.URL,java.lang.String)
+    317:317:public org.htmlcleaner.TagNode clean(java.net.URL)
+    799:799:public org.htmlcleaner.CleanerProperties getProperties()
+    817:817:public org.htmlcleaner.ITagInfoProvider getTagInfoProvider()
+    824:824:public org.htmlcleaner.CleanerTransformations getTransformations()
+    832:833:public void setTransformations(org.htmlcleaner.CleanerTransformations)
+    840:851:public java.lang.String getInnerHtml(org.htmlcleaner.TagNode)
+    862:882:public void setInnerHtml(org.htmlcleaner.TagNode,java.lang.String)
+org.htmlcleaner.HtmlCleanerException
+org.htmlcleaner.HtmlNode
+org.htmlcleaner.HtmlSerializer
+org.htmlcleaner.HtmlTokenizer:
+    private static final int WORKING_BUFFER_SIZE
+    226:226:private boolean isWhitespace()
+    265:265:private char getCurrentChar()
+org.htmlcleaner.PrettyHtmlSerializer
+org.htmlcleaner.PrettyXmlSerializer
+org.htmlcleaner.Serializer
+org.htmlcleaner.Serializer$HeadlessTagNode
+org.htmlcleaner.SimpleHtmlSerializer
+org.htmlcleaner.SimpleXmlSerializer
+org.htmlcleaner.SpecialEntity
+org.htmlcleaner.TagInfo:
+    protected static final int HEAD_AND_BODY
+    protected static final int HEAD
+    protected static final int BODY
+    protected static final int CONTENT_ALL
+    protected static final int CONTENT_NONE
+    protected static final int CONTENT_TEXT
+    213:214:public void setName(java.lang.String)
+    217:217:public int getContentType()
+    221:221:public java.util.Set getMustCloseTags()
+    225:226:public void setMustCloseTags(java.util.Set)
+    229:229:public java.util.Set getHigherTags()
+    233:234:public void setHigherTags(java.util.Set)
+    237:237:public java.util.Set getChildTags()
+    241:242:public void setChildTags(java.util.Set)
+    249:250:public void setPermittedTags(java.util.Set)
+    253:253:public java.util.Set getCopyTags()
+    257:258:public void setCopyTags(java.util.Set)
+    261:261:public java.util.Set getContinueAfterTags()
+    265:266:public void setContinueAfterTags(java.util.Set)
+    273:274:public void setRequiredParent(java.lang.String)
+    277:277:public int getBelongsTo()
+    281:282:public void setBelongsTo(int)
+    289:290:public void setFatalTag(java.lang.String)
+    297:298:public void setDeprecated(boolean)
+    305:306:public void setUnique(boolean)
+    313:313:public boolean isEmptyTag()
+    317:318:public void setIgnorePermitted(boolean)
+org.htmlcleaner.TagNode:
+    144:149:public boolean setName(java.lang.String)
+    172:172:public boolean hasAttribute(java.lang.String)
+    183:184:public void addAttribute(java.lang.String,java.lang.String)
+    220:220:public java.util.Map getNamespaceDeclarations()
+    228:231:public void removeAttribute(java.lang.String)
+    245:245:public boolean hasChildren()
+    249:250:void setChildren(java.util.List)
+    253:261:public java.util.List getChildTagList()
+    268:274:public org.htmlcleaner.TagNode[] getChildTags()
+    281:292:public java.lang.StringBuffer getText()
+    303:303:public org.htmlcleaner.DoctypeToken getDocType()
+    346:365:private org.htmlcleaner.TagNode findElement(org.htmlcleaner.TagNode$ITagNodeCondition,boolean)
+    416:416:public java.util.List getAllElementsList(boolean)
+    420:420:public org.htmlcleaner.TagNode[] getAllElements(boolean)
+    424:424:public org.htmlcleaner.TagNode findElementByName(java.lang.String,boolean)
+    428:428:public java.util.List getElementListByName(java.lang.String,boolean)
+    436:436:public org.htmlcleaner.TagNode findElementHavingAttribute(java.lang.String,boolean)
+    440:440:public java.util.List getElementListHavingAttribute(java.lang.String,boolean)
+    444:444:public org.htmlcleaner.TagNode[] getElementsHavingAttribute(java.lang.String,boolean)
+    448:448:public org.htmlcleaner.TagNode findElementByAttValue(java.lang.String,java.lang.String,boolean,boolean)
+    452:452:public java.util.List getElementListByAttValue(java.lang.String,java.lang.String,boolean,boolean)
+    456:456:public org.htmlcleaner.TagNode[] getElementsByAttValue(java.lang.String,java.lang.String,boolean,boolean)
+    484:484:public java.lang.Object[] evaluateXPath(java.lang.String)
+    513:514:public void removeAllChildren()
+    522:533:public void replaceChild(org.htmlcleaner.HtmlNode,org.htmlcleaner.HtmlNode)
+    540:547:public int getChildIndex(org.htmlcleaner.HtmlNode)
+    556:557:public void insertChild(int,org.htmlcleaner.HtmlNode)
+    565:569:public void insertChildBefore(org.htmlcleaner.HtmlNode,org.htmlcleaner.HtmlNode)
+    577:581:public void insertChildAfter(org.htmlcleaner.HtmlNode,org.htmlcleaner.HtmlNode)
+    641:642:public void traverse(org.htmlcleaner.TagNodeVisitor)
+    646:668:private boolean traverseInternally(org.htmlcleaner.TagNodeVisitor)
+    677:686:void collectNamespacePrefixesOnPath(java.util.Set)
+    689:701:java.lang.String getNamespaceURIOnPath(java.lang.String)
+    705:706:public void serialize(org.htmlcleaner.Serializer,java.io.Writer)
+    125:125:static java.util.Map access$0(org.htmlcleaner.TagNode)
+org.htmlcleaner.TagNode$TagAllCondition
+org.htmlcleaner.TagNode$TagNodeAttExistsCondition
+org.htmlcleaner.TagNode$TagNodeAttValueCondition
+org.htmlcleaner.TagNodeVisitor
+org.htmlcleaner.TagTransformation:
+    private java.lang.String sourceTag
+    60:68:public TagTransformation(java.lang.String,java.lang.String,boolean)
+    77:78:public TagTransformation(java.lang.String,java.lang.String)
+    86:87:public TagTransformation(java.lang.String)
+    99:103:public void addAttributeTransformation(java.lang.String,java.lang.String)
+    111:112:public void addAttributeTransformation(java.lang.String)
+    119:119:java.lang.String getSourceTag()
+org.htmlcleaner.Utils:
+    72:83:public static java.lang.String ltrim(java.lang.String)
+    91:102:public static java.lang.String rtrim(java.lang.String)
+    106:117:public static java.lang.String getCharsetFromContentTypeString(java.lang.String)
+    121:136:public static java.lang.String getCharsetFromContent(java.net.URL)
+    140:140:public static boolean isHexadecimalDigit(char)
+    155:155:public static boolean isReservedXmlChar(char)
+    160:163:public static boolean isValidInt(java.lang.String,int)
+    174:264:public static java.lang.String escapeXml(java.lang.String,org.htmlcleaner.CleanerProperties,boolean)
+    273:277:public static boolean isWhitespaceString(java.lang.Object)
+    296:311:public static boolean isValidXmlIdentifier(java.lang.String)
+    319:319:public static boolean isEmptyString(java.lang.Object)
+    360:371:public static java.lang.String[] tokenize(java.lang.String,java.lang.String)
+    375:402:public static void updateTagTransformations(org.htmlcleaner.CleanerTransformations,java.lang.String,java.lang.String)
+    411:415:public static boolean isFullUrl(java.lang.String)
+    424:451:public static java.lang.String fullUrl(java.lang.String,java.lang.String)
+    459:464:public static java.lang.String getXmlNSPrefix(java.lang.String)
+    472:477:public static java.lang.String getXmlName(java.lang.String)
+org.htmlcleaner.XPather
+org.htmlcleaner.XPatherException
+org.htmlcleaner.XmlSerializer

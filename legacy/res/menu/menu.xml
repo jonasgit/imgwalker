@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:title="@string/about_label"
+		android:alphabeticShortcut="@string/about_shortcut"
+		android:id="@+id/menu_about_id"/>
+    <item android:title="@string/buysettings_label"
+        android:alphabeticShortcut="@string/buysettings_shortcut"
+        android:id="@+id/menu_buysettings_id"
+        />
+    <item android:title="@string/settings_label"
+        android:alphabeticShortcut="@string/settings_shortcut"
+        android:id="@+id/menu_settings_id"
+        android:visible="false"
+        />
+</menu>

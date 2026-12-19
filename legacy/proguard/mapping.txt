@@ -1,0 +1,520 @@
+com.android.vending.billing.IMarketBillingService -> com.a.a.a.b:
+    android.os.Bundle sendBillingRequest(android.os.Bundle) -> a
+com.android.vending.billing.IMarketBillingService$Stub -> com.a.a.a.c:
+    com.android.vending.billing.IMarketBillingService asInterface(android.os.IBinder) -> a
+    boolean onTransact(int,android.os.Parcel,android.os.Parcel,int) -> onTransact
+com.android.vending.billing.IMarketBillingService$Stub$Proxy -> com.a.a.a.a:
+    android.os.IBinder mRemote -> a
+    android.os.IBinder asBinder() -> asBinder
+    android.os.Bundle sendBillingRequest(android.os.Bundle) -> a
+com.mozoft.imgwalker.BillingReceiver -> com.mozoft.imgwalker.BillingReceiver:
+    void onReceive(android.content.Context,android.content.Intent) -> onReceive
+com.mozoft.imgwalker.BillingService -> com.mozoft.imgwalker.BillingService:
+    com.android.vending.billing.IMarketBillingService mService -> a
+    java.util.LinkedList mPendingRequests -> b
+    java.util.HashMap mSentRequests -> c
+    void setContext(android.content.Context) -> a
+    android.os.IBinder onBind(android.content.Intent) -> onBind
+    void onStart(android.content.Intent,int) -> onStart
+    boolean bindToMarketBillingService() -> g
+    boolean checkBillingSupported() -> a
+    boolean requestPurchase$16da05f3(java.lang.String) -> a
+    boolean restoreTransactions() -> b
+    boolean confirmNotifications(int,java.lang.String[]) -> a
+    void purchaseStateChanged(int,java.lang.String,java.lang.String) -> a
+    void onServiceConnected(android.content.ComponentName,android.os.IBinder) -> onServiceConnected
+    void onServiceDisconnected(android.content.ComponentName) -> onServiceDisconnected
+    boolean access$0(com.mozoft.imgwalker.BillingService) -> a
+    java.util.LinkedList access$1() -> c
+    com.android.vending.billing.IMarketBillingService access$2() -> d
+    java.util.HashMap access$3() -> e
+    void access$4$78d40d3f() -> f
+com.mozoft.imgwalker.BillingService$BillingRequest -> com.mozoft.imgwalker.g:
+    int mStartId -> a
+    long mRequestId -> b
+    com.mozoft.imgwalker.BillingService this$0 -> c
+    int getStartId() -> b
+    boolean runRequest() -> c
+    boolean runIfConnected() -> d
+    void onRemoteException(android.os.RemoteException) -> a
+    long run() -> a
+    void responseCodeReceived(com.mozoft.imgwalker.Consts$ResponseCode) -> a
+    android.os.Bundle makeRequestBundle(java.lang.String) -> a
+    void logResponseCode(java.lang.String,android.os.Bundle) -> a
+com.mozoft.imgwalker.BillingService$CheckBillingSupported -> com.mozoft.imgwalker.s:
+    com.mozoft.imgwalker.BillingService this$0 -> a
+    long run() -> a
+com.mozoft.imgwalker.BillingService$ConfirmNotifications -> com.mozoft.imgwalker.e:
+    java.lang.String[] mNotifyIds -> a
+    com.mozoft.imgwalker.BillingService this$0 -> b
+    long run() -> a
+com.mozoft.imgwalker.BillingService$GetPurchaseInformation -> com.mozoft.imgwalker.u:
+    long mNonce -> a
+    java.lang.String[] mNotifyIds -> b
+    com.mozoft.imgwalker.BillingService this$0 -> c
+    long run() -> a
+    void onRemoteException(android.os.RemoteException) -> a
+com.mozoft.imgwalker.BillingService$RequestPurchase -> com.mozoft.imgwalker.h:
+    java.lang.String mProductId -> a
+    java.lang.String mDeveloperPayload -> b
+    com.mozoft.imgwalker.BillingService this$0 -> c
+    long run() -> a
+    void responseCodeReceived(com.mozoft.imgwalker.Consts$ResponseCode) -> a
+com.mozoft.imgwalker.BillingService$RestoreTransactions -> com.mozoft.imgwalker.i:
+    long mNonce -> a
+    com.mozoft.imgwalker.BillingService this$0 -> b
+    long run() -> a
+    void onRemoteException(android.os.RemoteException) -> a
+    void responseCodeReceived(com.mozoft.imgwalker.Consts$ResponseCode) -> a
+com.mozoft.imgwalker.Consts -> com.mozoft.imgwalker.r:
+    long BILLING_RESPONSE_INVALID_REQUEST_ID -> a
+com.mozoft.imgwalker.Consts$PurchaseState -> com.mozoft.imgwalker.p:
+    com.mozoft.imgwalker.Consts$PurchaseState PURCHASED -> a
+    com.mozoft.imgwalker.Consts$PurchaseState CANCELED -> b
+    com.mozoft.imgwalker.Consts$PurchaseState REFUNDED -> c
+    com.mozoft.imgwalker.Consts$PurchaseState[] ENUM$VALUES -> d
+    com.mozoft.imgwalker.Consts$PurchaseState valueOf(int) -> a
+    com.mozoft.imgwalker.Consts$PurchaseState[] values() -> values
+    com.mozoft.imgwalker.Consts$PurchaseState valueOf(java.lang.String) -> valueOf
+com.mozoft.imgwalker.Consts$ResponseCode -> com.mozoft.imgwalker.v:
+    com.mozoft.imgwalker.Consts$ResponseCode RESULT_OK -> a
+    com.mozoft.imgwalker.Consts$ResponseCode RESULT_USER_CANCELED -> b
+    com.mozoft.imgwalker.Consts$ResponseCode RESULT_SERVICE_UNAVAILABLE -> d
+    com.mozoft.imgwalker.Consts$ResponseCode RESULT_BILLING_UNAVAILABLE -> e
+    com.mozoft.imgwalker.Consts$ResponseCode RESULT_ITEM_UNAVAILABLE -> f
+    com.mozoft.imgwalker.Consts$ResponseCode RESULT_DEVELOPER_ERROR -> g
+    com.mozoft.imgwalker.Consts$ResponseCode RESULT_ERROR -> c
+    com.mozoft.imgwalker.Consts$ResponseCode[] ENUM$VALUES -> h
+    com.mozoft.imgwalker.Consts$ResponseCode valueOf(int) -> a
+    com.mozoft.imgwalker.Consts$ResponseCode[] values() -> values
+    com.mozoft.imgwalker.Consts$ResponseCode valueOf(java.lang.String) -> valueOf
+com.mozoft.imgwalker.Prefs -> com.mozoft.imgwalker.Prefs:
+    java.lang.Boolean OPT_AUTOSTART_DEF -> a
+    void onCreate(android.os.Bundle) -> onCreate
+    void onSharedPreferenceChanged(android.content.SharedPreferences,java.lang.String) -> onSharedPreferenceChanged
+    java.lang.Integer get_minimum_show_time(android.content.Context) -> a
+    java.lang.String get_default_url(android.content.Context) -> b
+    java.lang.Boolean get_autostart(android.content.Context) -> c
+    void onPause() -> onPause
+com.mozoft.imgwalker.PurchaseObserver -> com.mozoft.imgwalker.f:
+    android.app.Activity mActivity -> a
+    android.os.Handler mHandler -> b
+    java.lang.reflect.Method mStartIntentSender -> c
+    java.lang.Object[] mStartIntentSenderArgs -> d
+    java.lang.Class[] START_INTENT_SENDER_SIG -> e
+    void onBillingSupported(boolean) -> a
+    void onPurchaseStateChange$632548d3(com.mozoft.imgwalker.Consts$PurchaseState,java.lang.String,java.lang.String) -> a
+    void onRequestPurchaseResponse(com.mozoft.imgwalker.BillingService$RequestPurchase,com.mozoft.imgwalker.Consts$ResponseCode) -> a
+    void onRestoreTransactionsResponse$214137e0(com.mozoft.imgwalker.Consts$ResponseCode) -> a
+    void startBuyPageActivity(android.app.PendingIntent,android.content.Intent) -> a
+    void postPurchaseStateChange$632548d3(com.mozoft.imgwalker.Consts$PurchaseState,java.lang.String,long,java.lang.String) -> a
+com.mozoft.imgwalker.PurchaseObserver$1 -> com.mozoft.imgwalker.a:
+    com.mozoft.imgwalker.PurchaseObserver this$0 -> a
+    com.mozoft.imgwalker.Consts$PurchaseState val$purchaseState -> b
+    java.lang.String val$itemId -> c
+    int val$quantity -> d
+    long val$purchaseTime -> e
+    java.lang.String val$developerPayload -> f
+    void run() -> run
+com.mozoft.imgwalker.ResponseHandler -> com.mozoft.imgwalker.w:
+    com.mozoft.imgwalker.PurchaseObserver sPurchaseObserver -> a
+    void register(com.mozoft.imgwalker.PurchaseObserver) -> a
+    void checkBillingSupportedResponse(boolean) -> a
+    void buyPageIntentResponse(android.app.PendingIntent,android.content.Intent) -> a
+    void responseCodeReceived$2928eb(com.mozoft.imgwalker.BillingService$RequestPurchase,com.mozoft.imgwalker.Consts$ResponseCode) -> a
+    void responseCodeReceived$375f4a2$214137e0(com.mozoft.imgwalker.Consts$ResponseCode) -> a
+    com.mozoft.imgwalker.PurchaseObserver access$0() -> a
+com.mozoft.imgwalker.ResponseHandler$1 -> com.mozoft.imgwalker.c:
+    com.mozoft.imgwalker.Consts$PurchaseState val$purchaseState -> a
+    java.lang.String val$productId -> b
+    long val$purchaseTime -> c
+    java.lang.String val$developerPayload -> d
+    void run() -> run
+com.mozoft.imgwalker.Security -> com.mozoft.imgwalker.o:
+    java.security.SecureRandom RANDOM -> a
+    java.util.HashSet sKnownNonces -> b
+    long generateNonce() -> a
+    void removeNonce(long) -> a
+    java.util.ArrayList verifyPurchase(java.lang.String,java.lang.String) -> a
+    java.security.PublicKey generatePublicKey(java.lang.String) -> a
+    boolean verify(java.security.PublicKey,java.lang.String,java.lang.String) -> a
+com.mozoft.imgwalker.Security$VerifiedPurchase -> com.mozoft.imgwalker.d:
+    com.mozoft.imgwalker.Consts$PurchaseState purchaseState -> a
+    java.lang.String notificationId -> b
+    java.lang.String productId -> c
+    java.lang.String orderId -> f
+    long purchaseTime -> d
+    java.lang.String developerPayload -> e
+com.mozoft.imgwalker.imagesactivity -> com.mozoft.imgwalker.imagesactivity:
+    android.widget.ImageView imgView -> a
+    com.mozoft.imgwalker.PurchaseObserver mPurchaseObserver -> h
+    android.os.Handler mHandler -> i
+    com.mozoft.imgwalker.BillingService mBillingService -> j
+    boolean mSettingPurchased -> k
+    android.graphics.Bitmap bmImg -> b
+    java.util.Timer mTimer -> l
+    java.util.LinkedList pageQueue -> c
+    java.util.LinkedList imageQueue -> d
+    java.util.LinkedList visitedPages -> m
+    java.util.LinkedList visitedImages -> e
+    boolean working -> f
+    boolean skipOnce -> g
+    void onCreate(android.os.Bundle) -> onCreate
+    void onStart() -> onStart
+    void onRestart() -> onRestart
+    void onResume() -> onResume
+    void onPause() -> onPause
+    boolean onCreateOptionsMenu(android.view.Menu) -> onCreateOptionsMenu
+    boolean onPrepareOptionsMenu(android.view.Menu) -> onPrepareOptionsMenu
+    boolean onOptionsItemSelected(android.view.MenuItem) -> onOptionsItemSelected
+    void getWebPage(java.lang.String) -> a
+    void addImageToQueue(java.net.URL) -> a
+    void addPageToQueue(java.net.URL) -> b
+    void onSaveInstanceState(android.os.Bundle) -> onSaveInstanceState
+    void onRestoreInstanceState(android.os.Bundle) -> onRestoreInstanceState
+    java.lang.String getVersionName() -> a
+    void access$0(com.mozoft.imgwalker.imagesactivity) -> a
+    void access$1$75640d99(java.lang.String,java.lang.String) -> a
+    void access$2(com.mozoft.imgwalker.imagesactivity,boolean) -> a
+    java.util.Timer access$3(com.mozoft.imgwalker.imagesactivity) -> b
+com.mozoft.imgwalker.imagesactivity$1 -> com.mozoft.imgwalker.n:
+    com.mozoft.imgwalker.imagesactivity this$0 -> a
+    void run() -> run
+com.mozoft.imgwalker.imagesactivity$1$1 -> com.mozoft.imgwalker.q:
+    com.mozoft.imgwalker.imagesactivity$1 this$1 -> a
+    void run() -> run
+com.mozoft.imgwalker.imagesactivity$2 -> com.mozoft.imgwalker.m:
+    com.mozoft.imgwalker.imagesactivity this$0 -> a
+    void onClick(android.content.DialogInterface,int) -> onClick
+com.mozoft.imgwalker.imagesactivity$LoadTask -> com.mozoft.imgwalker.l:
+    boolean gotImage -> a
+    com.mozoft.imgwalker.imagesactivity this$0 -> b
+    void onPreExecute() -> onPreExecute
+    java.lang.String doInBackground$606be067() -> a
+    void onPostExecute(java.lang.Object) -> onPostExecute
+    java.lang.Object doInBackground(java.lang.Object[]) -> doInBackground
+com.mozoft.imgwalker.imagesactivity$imgwalkerPurchaseObserver -> com.mozoft.imgwalker.k:
+    com.mozoft.imgwalker.imagesactivity this$0 -> a
+    void onBillingSupported(boolean) -> a
+    void onPurchaseStateChange$632548d3(com.mozoft.imgwalker.Consts$PurchaseState,java.lang.String,java.lang.String) -> a
+    void onRequestPurchaseResponse(com.mozoft.imgwalker.BillingService$RequestPurchase,com.mozoft.imgwalker.Consts$ResponseCode) -> a
+    void onRestoreTransactionsResponse$214137e0(com.mozoft.imgwalker.Consts$ResponseCode) -> a
+com.mozoft.imgwalker.seedactivity -> com.mozoft.imgwalker.seedactivity:
+    android.widget.Button startButton -> a
+    com.mozoft.imgwalker.PurchaseObserver mPurchaseObserver -> b
+    android.os.Handler mHandler -> c
+    com.mozoft.imgwalker.BillingService mBillingService -> d
+    boolean mSettingPurchased -> e
+    void onCreate(android.os.Bundle) -> onCreate
+    boolean onCreateOptionsMenu(android.view.Menu) -> onCreateOptionsMenu
+    boolean onPrepareOptionsMenu(android.view.Menu) -> onPrepareOptionsMenu
+    boolean onOptionsItemSelected(android.view.MenuItem) -> onOptionsItemSelected
+    java.lang.String getVersionName() -> a
+    android.app.Dialog onCreateDialog(int) -> onCreateDialog
+    android.app.Dialog createDialog(int,int) -> a
+    void access$0(com.mozoft.imgwalker.seedactivity) -> a
+    void access$1$6f1d8dce(java.lang.String,java.lang.String) -> a
+    void access$2(com.mozoft.imgwalker.seedactivity,boolean) -> a
+com.mozoft.imgwalker.seedactivity$1 -> com.mozoft.imgwalker.t:
+    com.mozoft.imgwalker.seedactivity this$0 -> a
+    void onClick(android.view.View) -> onClick
+com.mozoft.imgwalker.seedactivity$2 -> com.mozoft.imgwalker.j:
+    com.mozoft.imgwalker.seedactivity this$0 -> a
+    void onClick(android.content.DialogInterface,int) -> onClick
+com.mozoft.imgwalker.seedactivity$imgwalkerPurchaseObserver -> com.mozoft.imgwalker.b:
+    com.mozoft.imgwalker.seedactivity this$0 -> a
+    void onBillingSupported(boolean) -> a
+    void onPurchaseStateChange$632548d3(com.mozoft.imgwalker.Consts$PurchaseState,java.lang.String,java.lang.String) -> a
+    void onRequestPurchaseResponse(com.mozoft.imgwalker.BillingService$RequestPurchase,com.mozoft.imgwalker.Consts$ResponseCode) -> a
+    void onRestoreTransactionsResponse$214137e0(com.mozoft.imgwalker.Consts$ResponseCode) -> a
+com.mozoft.imgwalker.util.Base64 -> com.mozoft.imgwalker.a.b:
+    byte[] ALPHABET -> a
+    byte[] WEBSAFE_ALPHABET -> b
+    byte[] DECODABET -> c
+    byte[] WEBSAFE_DECODABET -> d
+    boolean $assertionsDisabled -> e
+    int decode4to3$355785af(byte[],byte[],int,byte[]) -> a
+    byte[] decode(java.lang.String) -> a
+com.mozoft.imgwalker.util.Base64DecoderException -> com.mozoft.imgwalker.a.a:
+org.htmlcleaner.BaseToken -> a.a.q:
+org.htmlcleaner.CleanerProperties -> a.a.k:
+    org.htmlcleaner.ITagInfoProvider tagInfoProvider -> a
+    boolean advancedXmlEscape -> o
+    boolean transResCharsToNCR -> p
+    boolean useCdataForScriptAndStyle -> q
+    boolean translateSpecialEntities -> r
+    boolean transSpecialEntitiesToNCR -> s
+    boolean recognizeUnicodeChars -> t
+    boolean omitUnknownTags -> b
+    boolean treatUnknownTagsAsContent -> c
+    boolean omitDeprecatedTags -> d
+    boolean treatDeprecatedTagsAsContent -> e
+    boolean omitComments -> f
+    boolean omitXmlDeclaration -> u
+    boolean omitDoctypeDeclaration -> v
+    boolean omitHtmlEnvelope -> g
+    boolean useEmptyElementTags -> w
+    boolean allowMultiWordAttributes -> h
+    boolean allowHtmlInsideAttributes -> i
+    boolean ignoreQuestAndExclam -> j
+    boolean namespacesAware -> k
+    java.lang.String hyphenReplacementInComment -> l
+    java.lang.String pruneTags -> m
+    java.lang.String booleanAttributeValues -> n
+org.htmlcleaner.CleanerTransformations -> a.a.t:
+    java.util.Map mappings -> a
+    boolean hasTransformationForTag(java.lang.String) -> a
+    org.htmlcleaner.TagTransformation getTransformation(java.lang.String) -> b
+org.htmlcleaner.CommentNode -> a.a.j:
+    java.lang.StringBuilder content -> a
+    java.lang.String toString() -> toString
+org.htmlcleaner.ContentNode -> a.a.u:
+    java.lang.StringBuilder content -> a
+    java.lang.String toString() -> toString
+org.htmlcleaner.DefaultTagProvider -> a.a.m:
+    org.htmlcleaner.DefaultTagProvider _instance -> a
+    org.htmlcleaner.DefaultTagProvider getInstance() -> a
+    org.htmlcleaner.TagInfo getTagInfo(java.lang.String) -> a
+org.htmlcleaner.DoctypeToken -> a.a.g:
+    java.lang.String part1 -> a
+    java.lang.String part2 -> b
+    java.lang.String part3 -> c
+    java.lang.String part4 -> d
+    java.lang.String clean(java.lang.String) -> a
+    java.lang.String toString() -> toString
+org.htmlcleaner.EndTagToken -> a.a.c:
+    void setAttribute(java.lang.String,java.lang.String) -> a
+org.htmlcleaner.HtmlCleaner -> a.a.s:
+    java.lang.String DEFAULT_CHARSET -> a
+    org.htmlcleaner.CleanerProperties properties -> b
+    org.htmlcleaner.ITagInfoProvider tagInfoProvider -> c
+    org.htmlcleaner.CleanerTransformations transformations -> d
+    org.htmlcleaner.TagNode clean(java.io.InputStream) -> a
+    org.htmlcleaner.TagNode clean(java.io.Reader,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    org.htmlcleaner.TagNode createTagNode(java.lang.String,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> b
+    org.htmlcleaner.TagNode makeTagNodeCopy(org.htmlcleaner.TagNode,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    void calculateRootNode(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    void addAttributesToTag(org.htmlcleaner.TagNode,java.util.Map) -> a
+    boolean isAllowedInLastOpenTag(org.htmlcleaner.BaseToken,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    void saveToLastOpenTag(java.util.List,org.htmlcleaner.BaseToken,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    boolean isStartToken(java.lang.Object) -> a
+    void makeTree(java.util.List,java.util.ListIterator,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    void createDocumentNodes(java.util.List,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    java.util.List closeSnippet(java.util.List,org.htmlcleaner.HtmlCleaner$TagPos,java.lang.Object,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    void closeAll(java.util.List,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> b
+    void addPossibleHeadCandidate(org.htmlcleaner.TagInfo,org.htmlcleaner.TagNode,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    org.htmlcleaner.ITagInfoProvider access$0(org.htmlcleaner.HtmlCleaner) -> a
+    org.htmlcleaner.TagNode access$1$552569db(java.lang.String,org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+org.htmlcleaner.HtmlCleaner$1 -> a.a.i:
+    org.htmlcleaner.HtmlCleaner this$0 -> a
+    org.htmlcleaner.HtmlCleaner$CleanTimeValues val$cleanTimeValues -> b
+    void makeTree(java.util.List) -> a
+    org.htmlcleaner.TagNode createTagNode(java.lang.String) -> a
+org.htmlcleaner.HtmlCleaner$CleanTimeValues -> a.a.n:
+    org.htmlcleaner.HtmlCleaner$OpenTags _openTags -> a
+    boolean _headOpened -> b
+    boolean _bodyOpened -> c
+    java.util.Set _headTags -> d
+    java.util.Set allTags -> e
+    org.htmlcleaner.TagNode htmlNode -> f
+    org.htmlcleaner.TagNode bodyNode -> g
+    org.htmlcleaner.TagNode headNode -> h
+    org.htmlcleaner.TagNode rootNode -> i
+    java.util.Set pruneTagSet -> j
+    java.util.Set pruneNodeSet -> k
+    org.htmlcleaner.HtmlCleaner this$0 -> l
+    void access$1(org.htmlcleaner.HtmlCleaner$CleanTimeValues,org.htmlcleaner.HtmlCleaner$OpenTags) -> a
+    void access$2(org.htmlcleaner.HtmlCleaner$CleanTimeValues,boolean) -> a
+    void access$3(org.htmlcleaner.HtmlCleaner$CleanTimeValues,boolean) -> b
+    java.util.Set access$4(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> a
+    java.util.Set access$5(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> b
+    void access$6(org.htmlcleaner.HtmlCleaner$CleanTimeValues,org.htmlcleaner.TagNode) -> a
+    void access$7(org.htmlcleaner.HtmlCleaner$CleanTimeValues,org.htmlcleaner.TagNode) -> b
+    void access$8(org.htmlcleaner.HtmlCleaner$CleanTimeValues,org.htmlcleaner.TagNode) -> c
+    void access$9(org.htmlcleaner.HtmlCleaner$CleanTimeValues,org.htmlcleaner.TagNode) -> d
+    org.htmlcleaner.TagNode access$10(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> c
+    org.htmlcleaner.TagNode access$11(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> d
+    org.htmlcleaner.TagNode access$12(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> e
+    java.util.Set access$13(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> f
+    org.htmlcleaner.TagNode access$14(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> g
+    java.util.Set access$15(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> h
+    org.htmlcleaner.HtmlCleaner$OpenTags access$16(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> i
+    boolean access$17(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> j
+    boolean access$18(org.htmlcleaner.HtmlCleaner$CleanTimeValues) -> k
+org.htmlcleaner.HtmlCleaner$OpenTags -> a.a.r:
+    java.util.List list -> a
+    org.htmlcleaner.HtmlCleaner$TagPos last -> b
+    java.util.Set set -> c
+    org.htmlcleaner.HtmlCleaner this$0 -> d
+    boolean isEmpty() -> a
+    org.htmlcleaner.HtmlCleaner$TagPos findTag(java.lang.String) -> a
+    boolean access$1(org.htmlcleaner.HtmlCleaner$OpenTags,java.lang.String) -> a
+    org.htmlcleaner.HtmlCleaner$TagPos access$2(org.htmlcleaner.HtmlCleaner$OpenTags,java.lang.String) -> b
+    java.util.List access$3(org.htmlcleaner.HtmlCleaner$OpenTags) -> a
+    org.htmlcleaner.HtmlCleaner$TagPos access$4(org.htmlcleaner.HtmlCleaner$OpenTags) -> b
+    org.htmlcleaner.HtmlCleaner$TagPos access$5(org.htmlcleaner.HtmlCleaner$OpenTags) -> c
+    boolean access$6(org.htmlcleaner.HtmlCleaner$OpenTags) -> d
+    boolean access$7(org.htmlcleaner.HtmlCleaner$OpenTags,java.util.Set) -> a
+    boolean access$8(org.htmlcleaner.HtmlCleaner$OpenTags,java.lang.String) -> c
+    void access$9(org.htmlcleaner.HtmlCleaner$OpenTags,java.lang.String,int) -> a
+    void access$10(org.htmlcleaner.HtmlCleaner$OpenTags,java.lang.String) -> d
+    org.htmlcleaner.HtmlCleaner$TagPos access$11(org.htmlcleaner.HtmlCleaner$OpenTags) -> e
+org.htmlcleaner.HtmlCleaner$TagPos -> a.a.p:
+    int position -> a
+    java.lang.String name -> b
+    org.htmlcleaner.TagInfo info -> c
+    org.htmlcleaner.HtmlCleaner this$0 -> d
+    java.lang.String access$0(org.htmlcleaner.HtmlCleaner$TagPos) -> a
+    org.htmlcleaner.TagInfo access$1(org.htmlcleaner.HtmlCleaner$TagPos) -> b
+    int access$2(org.htmlcleaner.HtmlCleaner$TagPos) -> c
+org.htmlcleaner.HtmlTokenizer -> a.a.f:
+    java.io.BufferedReader _reader -> a
+    char[] _working -> b
+    int _pos -> c
+    int _len -> d
+    char[] _saved -> e
+    int _savedLen -> f
+    org.htmlcleaner.DoctypeToken _docType -> g
+    org.htmlcleaner.TagToken _currentTagToken -> h
+    java.util.List _tokenList -> i
+    boolean _asExpected -> j
+    boolean _isScriptContext -> k
+    org.htmlcleaner.CleanerProperties props -> l
+    boolean isOmitUnknownTags -> m
+    boolean isTreatUnknownTagsAsContent -> n
+    boolean isOmitDeprecatedTags -> o
+    boolean isTreatDeprecatedTagsAsContent -> p
+    boolean isNamespacesAware -> q
+    boolean isOmitComments -> r
+    boolean isAllowMultiWordAttributes -> s
+    boolean isAllowHtmlInsideAttributes -> t
+    org.htmlcleaner.CleanerTransformations transformations -> u
+    org.htmlcleaner.ITagInfoProvider tagInfoProvider -> v
+    java.lang.StringBuilder commonStr -> w
+    void addToken(org.htmlcleaner.BaseToken) -> a
+    void makeTree(java.util.List) -> a
+    org.htmlcleaner.TagNode createTagNode(java.lang.String) -> a
+    void readIfNeeded(int) -> a
+    java.util.List getTokenList() -> a
+    void go() -> d
+    void go(int) -> b
+    boolean startsWith(java.lang.String) -> b
+    boolean startsWithSimple(java.lang.String) -> c
+    boolean isWhitespaceSafe() -> e
+    boolean isChar(int,char) -> a
+    boolean isCharSimple(char) -> a
+    boolean isCharEquals(char) -> b
+    boolean isIdentifierStartChar(int) -> c
+    boolean isValidXmlCharSafe() -> f
+    boolean isAllRead() -> g
+    void save(char) -> c
+    void saveCurrent() -> h
+    void saveCurrentSafe() -> i
+    void skipWhitespaces() -> j
+    boolean addSavedAsContent() -> k
+    void start() -> b
+    boolean isReservedTag(java.lang.String) -> d
+    void tagEnd() -> l
+    java.lang.String identifier() -> m
+    void tagAttributes() -> n
+    java.lang.String attributeValue() -> o
+    boolean content() -> p
+    void ignoreUntil(char) -> d
+    void comment() -> q
+    org.htmlcleaner.DoctypeToken getDocType() -> c
+org.htmlcleaner.ITagInfoProvider -> a.a.a:
+    org.htmlcleaner.TagInfo getTagInfo(java.lang.String) -> a
+org.htmlcleaner.TagInfo -> a.a.e:
+    java.lang.String name -> a
+    int contentType -> b
+    java.util.Set mustCloseTags -> c
+    java.util.Set higherTags -> d
+    java.util.Set childTags -> e
+    java.util.Set permittedTags -> f
+    java.util.Set copyTags -> g
+    java.util.Set continueAfterTags -> h
+    int belongsTo -> i
+    java.lang.String requiredParent -> j
+    java.lang.String fatalTag -> k
+    boolean deprecated -> l
+    boolean unique -> m
+    boolean ignorePermitted -> n
+    void defineFatalTags(java.lang.String) -> a
+    void defineRequiredEnclosingTags(java.lang.String) -> b
+    void defineForbiddenTags(java.lang.String) -> c
+    void defineAllowedChildrenTags(java.lang.String) -> d
+    void defineHigherLevelTags(java.lang.String) -> e
+    void defineCloseBeforeCopyInsideTags(java.lang.String) -> f
+    void defineCloseInsideCopyAfterTags(java.lang.String) -> g
+    void defineCloseBeforeTags(java.lang.String) -> h
+    java.util.Set getPermittedTags() -> a
+    java.lang.String getRequiredParent() -> b
+    java.lang.String getFatalTag() -> c
+    boolean isDeprecated() -> d
+    boolean isUnique() -> e
+    boolean isIgnorePermitted() -> f
+    boolean allowsBody() -> g
+    boolean isHigher(java.lang.String) -> i
+    boolean isCopy(java.lang.String) -> j
+    boolean hasCopyTags() -> h
+    boolean isContinueAfter(java.lang.String) -> k
+    boolean hasPermittedTags() -> i
+    boolean isHeadTag() -> j
+    boolean isHeadAndBodyTag() -> k
+    boolean isMustCloseTag(org.htmlcleaner.TagInfo) -> a
+    boolean allowsItem(org.htmlcleaner.BaseToken) -> a
+    boolean allowsAnything() -> l
+org.htmlcleaner.TagNode -> a.a.o:
+    org.htmlcleaner.TagNode parent -> b
+    java.util.Map attributes -> c
+    java.util.List children -> d
+    org.htmlcleaner.DoctypeToken docType -> e
+    java.util.Map nsDeclarations -> f
+    java.util.List itemsToMove -> g
+    boolean isFormed -> h
+    java.lang.String getAttributeByName(java.lang.String) -> a
+    java.util.Map getAttributes() -> b
+    void setAttribute(java.lang.String,java.lang.String) -> a
+    void addNamespaceDeclaration(java.lang.String,java.lang.String) -> b
+    java.util.List getChildren() -> c
+    org.htmlcleaner.TagNode getParent() -> d
+    void setDocType(org.htmlcleaner.DoctypeToken) -> a
+    void addChild(java.lang.Object) -> a
+    void addChildren(java.util.List) -> a
+    java.util.List getElementList(org.htmlcleaner.TagNode$ITagNodeCondition,boolean) -> a
+    org.htmlcleaner.TagNode[] getElementsByName$4f781d20(java.lang.String) -> b
+    boolean removeFromTree() -> e
+    boolean removeChild(java.lang.Object) -> b
+    void addItemForMoving(org.htmlcleaner.BaseToken) -> a
+    java.util.List getItemsToMove() -> f
+    void setItemsToMove$61fb9e66() -> g
+    boolean isFormed() -> h
+    void setFormed() -> i
+    void transformAttributes(org.htmlcleaner.TagTransformation) -> a
+    org.htmlcleaner.TagNode makeCopy() -> j
+org.htmlcleaner.TagNode$ITagNodeCondition -> a.a.v:
+    boolean satisfy(org.htmlcleaner.TagNode) -> a
+org.htmlcleaner.TagNode$TagNodeNameCondition -> a.a.l:
+    java.lang.String name -> a
+    org.htmlcleaner.TagNode this$0 -> b
+    boolean satisfy(org.htmlcleaner.TagNode) -> a
+org.htmlcleaner.TagToken -> a.a.d:
+    java.lang.String name -> a
+    java.lang.String getName() -> a
+    java.lang.String toString() -> toString
+    void setAttribute(java.lang.String,java.lang.String) -> a
+org.htmlcleaner.TagTransformation -> a.a.b:
+    java.lang.String destTag -> a
+    boolean preserveSourceAttributes -> b
+    java.util.Map attributeTransformations -> c
+    boolean hasAttributeTransformations() -> a
+    java.lang.String getDestTag() -> b
+    boolean isPreserveSourceAttributes() -> c
+    java.util.Map getAttributeTransformations() -> d
+org.htmlcleaner.Utils -> a.a.h:
+    java.lang.String VAR_START -> a
+    java.lang.String VAR_END -> b
+    java.util.Map RESERVED_XML_CHARS -> c
+    boolean isValidXmlChar(char) -> a
+    boolean isIdentifierHelperChar(char) -> b
+    java.lang.String evaluateTemplate(java.lang.String,java.util.Map) -> a

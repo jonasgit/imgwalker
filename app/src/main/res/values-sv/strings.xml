@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">Skriv in URL (webbsideaddress) att börja med:</string>
+    <string name="app_name">imgwalker</string>
+    <string name="images_label">Bilder</string>
+    <string name="default_url">"https://www.louvre.fr"</string>
+    
+    <string name="about_label">Om</string>
+    <string name="about_shortcut">o</string>
+    <string name="about_text_body1">"imgwalker v"</string>
+    <string name="about_text_body2">" © Mozoft\n\n"
+            "innehåller htmlcleaner av Vladimir Nikic et al."</string>
+
+    <string name="settings_label">Inställningar</string>
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_shortcut">i</string>    
+
+    <string name="default_url_title">Start URL</string>
+    <string name="autostart_title">Snabbstart</string>
+    <string name="autostart_summary">Starta direkt med start URL</string>
+
+    <string name="start">Starta</string>
+    <string name="bad_url">Felaktig URL, en riktig URL ser ut som &lt;https://www.example.com&gt;. Försök igen.</string>
+    <string name="end_of_internet">Hittade slutet på internet.</string>
+    <string name="bad_show_time">Ange ett helt antal sekunder, minst 1.</string>
+    <string name="minimum_show_time_summary">Minsta visningstid (s)</string>
+</resources>

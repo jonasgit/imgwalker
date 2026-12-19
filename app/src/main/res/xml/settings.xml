@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <EditTextPreference
+        android:defaultValue="@string/default_url"
+        android:key="default_url_key"
+        android:title="@string/default_url_title"
+        app:iconSpaceReserved="false"
+        app:useSimpleSummaryProvider="true" />
+    <CheckBoxPreference
+        android:defaultValue="false"
+        android:key="autostart_key"
+        android:summary="@string/autostart_summary"
+        android:title="@string/autostart_title"
+        app:iconSpaceReserved="false" />
+    <EditTextPreference
+        android:defaultValue="2"
+        android:key="minimum_show_time_key"
+        android:title="@string/minimum_show_time_summary"
+        app:iconSpaceReserved="false"
+        app:useSimpleSummaryProvider="true" />
+</PreferenceScreen>
